@@ -1,8 +1,7 @@
 
 ## About Me
 
-
-👋 Hi there! I’m a 5th-semester Computer Science student with a strong passion for exploring new technologies, solving challenging problems, and continuously expanding my technical skills. I enjoy working across different areas of software development and love collaborating on projects that encourage learning, creativity, and innovation.
+Hi there! I’m a 5th-semester Computer Science student with a strong passion for exploring new technologies, solving challenging problems, and continuously expanding my technical skills. I enjoy working across different areas of software development and love collaborating on projects that encourage learning, creativity, and innovation.
 
 
 # Skills
@@ -60,11 +59,11 @@
 
 </div>
 
-# LeetCode Stats
+# Kaggle
 
 <div align="center">
 
- ![](https://leetcard.jacoblin.cool/CodeMaster4711?border=0&radius=20)
+ ![Kaggle Competitions](https://road-to-kaggle-grandmaster.vercel.app/api/badges/CodeMaster4711/competition)
 </div>
 
 
