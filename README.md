@@ -1,7 +1,7 @@
 
 ## About Me
 
-Hi there! I’m a 5th-semester Computer Science student with a strong passion for exploring new technologies, solving challenging problems, and continuously expanding my technical skills. I enjoy working across different areas of software development and love collaborating on projects that encourage learning, creativity, and innovation.
+Hi there! I’m a 7th-semester Computer Science student with a strong passion for exploring new technologies, solving challenging problems, and continuously expanding my technical skills. I enjoy working across different areas of software development and love collaborating on projects that encourage learning, creativity, and innovation.
 
 
 # Skills
@@ -59,14 +59,6 @@ Hi there! I’m a 5th-semester Computer Science student with a strong passion fo
 
 </div>
 
-# Kaggle
-
-<div align="center">
-
- ![Kaggle Competitions](https://road-to-kaggle-grandmaster.vercel.app/api/badges/CodeMaster4711/competition)
-</div>
-
-
  # 📊 GitHub Stats
 
 <div align="center">
@@ -76,13 +68,5 @@ Hi there! I’m a 5th-semester Computer Science student with a strong passion fo
 
 </div>
 
-# 🏆 GitHub Trophies
-
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=CodeMaster4711&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
 
 ---
